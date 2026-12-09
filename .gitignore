@@ -1,0 +1,75 @@
+
+# ==========================================
+# NEUROINSIGHT ASD - Git Ignore Configuration
+# ==========================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and testing files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Medical imaging datasets
+dataset/
+*.nii
+*.nii.gz
+*.dcm
+*.dicom
+*.nrrd
+*.mgz
+*.mgh
+
+# Participant information
+*.csv
+*.tsv
+*.xlsx
+
+# Trained models and checkpoints
+models/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.onnx
+*.safetensors
+*.pkl
+*.joblib
+
+# Generated reports and results
+reports/
+results/
+
+# Private documentation and reference papers
+documentation/
+*.pdf
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Credentials and sensitive configuration
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
