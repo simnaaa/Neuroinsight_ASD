@@ -3,8 +3,7 @@
 ## An Explainable Deep Learning-Based Structural Brain MRI Analysis and Research Reporting System for Autism Spectrum Disorder
 
 **Project Type:** MCA Final Year Project  
-**Domain:** Deep Learning, Explainable AI and Medical Image Analysis  
-**Development Status:** Under Development
+**Domain:** Deep Learning, Explainable AI and Medical Image Analysis
 
 ## Overview
 
@@ -24,7 +23,7 @@ The system aims to integrate three-dimensional deep learning models, explainable
 - Develop an interactive Streamlit graphical user interface.
 - Generate structured, downloadable PDF research reports.
 
-## Proposed Features
+## System Features
 
 ### Structural MRI Analysis
 
@@ -38,7 +37,7 @@ Processing and analysis of structural brain MRI scans using appropriate preproce
 
 ### Explainable Artificial Intelligence
 
-3D Grad-CAM heatmaps highlighting MRI regions that influence model predictions.
+3D Grad-CAM heatmaps highlighting MRI regions that influence model predictions to support model interpretability.
 
 ### Interactive MRI Visualization
 
@@ -71,33 +70,40 @@ Generation of structured PDF research reports containing:
 
 The project uses structural MRI data from the Autism Brain Imaging Data Exchange (ABIDE) repository.
 
-- **Initial dataset:** ABIDE I – Caltech
+- **Primary dataset:** ABIDE I
+- **Initial pilot dataset:** ABIDE I – Caltech
+- **Additional dataset:** ABIDE II, subject to research requirements and data availability
 - **Imaging modality:** Structural T1-weighted MRI
 - **File format:** NIfTI (.nii.gz)
 - **Research categories:** Autism Spectrum Disorder (ASD) and Typically Developing (TD)
 
-Official dataset source:
+Official dataset sources:
 
-https://fcon_1000.projects.nitrc.org/indi/abide/abide_I.html
+- [ABIDE I](https://fcon_1000.projects.nitrc.org/indi/abide/abide_I.html)
+- [ABIDE II](https://fcon_1000.projects.nitrc.org/indi/abide/abide_II.html)
 
-Participant-level MRI data and phenotypic information are maintained locally and excluded from version control.
+Participant-level MRI data and phenotypic information are maintained in restricted research storage and excluded from version control.
 
-## Proposed System Workflow
+## System Workflow
 
 1. Structural MRI input
-2. Image quality assessment and preprocessing
-3. Deep learning-based MRI classification
-4. Model comparison and performance evaluation
-5. Explainable AI visualization using 3D Grad-CAM
-6. Reliability and uncertainty assessment
-7. Interactive result presentation
-8. Automated PDF research report generation
+2. Image quality assessment
+3. MRI preprocessing and standardization
+4. Dataset preparation
+5. Deep learning-based MRI classification
+6. Model comparison and performance evaluation
+7. Explainable AI visualization using 3D Grad-CAM
+8. Reliability and uncertainty assessment
+9. Interactive result presentation
+10. Automated PDF research report generation
 
-## Proposed Technology Stack
+## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python 3.12 | Core programming language |
+| Python | Core programming language |
+| Google Colab | Development and experimentation |
+| Google Drive | Persistent research data and project storage |
 | PyTorch | Deep learning model development |
 | MONAI | Medical imaging workflows |
 | NiBabel | Structural MRI processing |
@@ -106,11 +112,13 @@ Participant-level MRI data and phenotypic information are maintained locally and
 | SciPy | Scientific computing |
 | Scikit-learn | Model evaluation |
 | Matplotlib | MRI and result visualization |
+| ipywidgets | Interactive notebook visualization |
 | TorchIO | Medical image transformations |
 | Streamlit | Graphical user interface |
 | ReportLab | PDF research report generation |
-| Git and GitHub | Version control |
-| Visual Studio Code | Development environment |
+| Git and GitHub | Source code management and version control |
+
+The technology stack includes planned tools. Project dependencies are maintained separately in `requirements.txt`.
 
 ## Model Evaluation Metrics
 
@@ -121,6 +129,8 @@ Participant-level MRI data and phenotypic information are maintained locally and
 - Sensitivity
 - Specificity
 - ROC-AUC
+
+Model evaluation follows appropriate participant-level data splitting practices to reduce data leakage. Multi-site evaluation and model generalization are considered within the research methodology.
 
 ## Project Structure
 
@@ -139,10 +149,25 @@ NEUROINSIGHT_ASD/
 ├── src/
 ├── tests/
 ├── .gitignore
+├── requirements.txt
 └── README.md
 ```
 
-Dataset files, private documentation, trained model weights and sensitive research outputs are excluded from version control.
+### Directory Description
+
+| Directory | Purpose |
+|---|---|
+| application/ | Streamlit application and user interface |
+| dataset/ | Raw MRI, phenotypic and preprocessed data |
+| documentation/ | Project and research documentation |
+| models/ | Trained model weights and checkpoints |
+| notebooks/ | Research and development notebooks |
+| reports/ | Generated PDF research reports |
+| results/ | Evaluation results and research outputs |
+| src/ | Reusable Python source modules |
+| tests/ | Automated testing and validation |
+
+Dataset files, private documentation, trained model weights, credentials and sensitive research outputs are excluded from version control.
 
 ## Base Paper
 
@@ -156,12 +181,14 @@ https://doi.org/10.1371/journal.pone.0276832
 
 ## Research Ethics and Data Privacy
 
-The project is intended for academic research. Dataset usage must comply with applicable ABIDE data-use requirements. Participant-level data and sensitive research outputs must not be uploaded to the repository.
+NEUROINSIGHT ASD is intended for academic, non-commercial research.
+
+Dataset usage must comply with applicable ABIDE data-use requirements, licensing conditions, attribution requirements and institutional data protection policies.
+
+Participant-level MRI data, phenotypic information, credentials and sensitive research outputs must not be uploaded to the source code repository.
+
+Model predictions and explainability results must be interpreted within the limitations of the dataset, preprocessing methodology and model evaluation procedures.
 
 ## Medical Disclaimer
 
-NEUROINSIGHT ASD is strictly an academic research prototype. It is not a clinically validated diagnostic tool or a replacement for professional developmental and behavioural assessment.
-
-## Development Status
-
-The project is currently under development. Dataset preparation, MRI preprocessing, deep learning model development, explainability, reliability assessment and application integration will be implemented progressively.
+NEUROINSIGHT ASD is strictly an academic research prototype. It is not a clinically validated diagnostic tool and is not intended for clinical diagnosis, treatment decisions or as a replacement for professional developmental and behavioural assessment.
