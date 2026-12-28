@@ -1,4 +1,8 @@
+# NEUROINSIGHT ASD
+# Dependencies verified through Notebook 03
+# Python version: 3.13.18
 
+# Core scientific and MRI processing dependencies
 numpy==2.4.6
 pandas==2.2.3
 nibabel==5.5.0
@@ -9,4 +13,9 @@ ipywidgets==7.7.1
 tqdm==4.67.3
 hd-bet==2.0.1
 nnunetv2==2.9.1
+
+# PyTorch - select the appropriate CPU/CUDA build
 torch==2.14.1
+
+# Install PyTorch using the appropriate official index.
+# HD-BET pretrained parameters are managed separately.
