@@ -2,7 +2,6 @@
 
 ## An Explainable Deep Learning-Based Structural Brain MRI Analysis and Research Reporting System for Autism Spectrum Disorder
 
-**Project Type:** MCA Final Year Project  
 **Domain:** Deep Learning, Explainable AI and Medical Image Analysis
 
 ## Overview
